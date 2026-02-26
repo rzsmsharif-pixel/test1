@@ -1,0 +1,84 @@
+body{
+    font-family: Arial, sans-serif;
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #f4f4f4;
+}
+
+/* صفحه بازی */
+.grid{
+    display: grid;
+    grid-template-columns: 50px repeat(5,80px);
+    grid-template-rows: 50px repeat(5,80px);
+    gap: 2px;
+}
+
+/* خانه ها */
+.cell{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: white;
+    border: 1px solid #333;
+    position: relative;
+    cursor: pointer;
+}
+
+.header{
+    background: #ddd;
+    font-weight: bold;
+}
+
+/* مختصات کم رنگ */
+.label{
+    position: absolute;
+    bottom: 4px;
+    right: 6px;
+    font-size: 11px;
+    color: rgba(0,0,0,0.25);
+}
+
+/* مهره */
+.piece{
+    font-size: 24px;
+    font-weight: bold;
+    color: darkred;
+    cursor: pointer;
+    transition: transform 0.1s ease;
+}
+
+/* selected piece scales up */
+.piece.selected{
+    transform: scale(1.2);
+}
+
+/* خانه های مجاز حرکت */
+.valid{
+    background: #55efc4 !important;
+}
+
+/* خانهٔ مهرهٔ انتخاب‌شده */
+.cell.selected{
+    background: #ccc !important;
+}
+
+/* پنل توضیحات */
+.panel{
+    width: 240px;
+    padding: 15px;
+    background: white;
+    border: 1px solid #ccc;
+    margin-bottom: 15px;
+    min-height: 80px;
+    line-height: 1.6;
+}
+
+/* دکمه */
+button{
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}

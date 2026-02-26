@@ -1,0 +1,42 @@
+
+game/
+│
+├── core/
+│   ├── GameState.js
+│   ├── TurnManager.js
+│   ├── GameEngine.js
+│
+├── board/
+│   ├── BoardConfig.js
+│   ├── BoardBuilder.js
+│   ├── BoardQuery.js
+│   ├── BoardRenderer.js
+│   ├── BoardHighlighter.js
+│
+├── pieces/
+│   ├── Piece.js
+│   ├── PieceFactory.js
+│
+├── players/
+│   ├── Player.js
+│   ├── PlayerFactory.js
+│
+├── movement/
+│   ├── Coord.js
+│   ├── MovementRules.js
+│   ├── MovementService.js
+│
+├── combat/
+│   ├── CaptureService.js
+│
+├── selection/
+│   ├── SelectionService.js
+│
+├── victory/
+│   ├── VictoryRules.js
+│
+├── ui/
+│   ├── InfoPanel.js
+│   ├── InputHandler.js
+│
+└── main.js
